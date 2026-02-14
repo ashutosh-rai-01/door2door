@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Door2Door Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>Door2Door</h1>
+        <nav>
+            <a href=".hero">Home</a>
+            <a href="#services">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="image2.png">
+        <div>
+            <h2>All Home Services at Your Doorstep</h2>
+            <p>Sweeping, Cleaning, Plumber, Cook, Painter & More</p>
+            <button onclick="scrollToServices()">Explore Services</button>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Sweeping</h3>
+                <p>Professional floor sweeping service.</p>
+                <button onclick="bookService('Sweeping')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>Room Cleaning</h3>
+                <p>Deep cleaning for your rooms.</p>
+                <button onclick="bookService('Room Cleaning')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>House Cleaning</h3>
+                <p>Complete house cleaning solutions.</p>
+                <button onclick="bookService('House Cleaning')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>Plumber</h3>
+                <p>Fix leaks, pipes & fittings.</p>
+                <button onclick="bookService('Plumber')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>Cook</h3>
+                <p>Daily & occasional cooking services.</p>
+                <button onclick="bookService('Cook')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>Painter</h3>
+                <p>Interior & exterior painting.</p>
+                <button onclick="bookService('Painter')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>Carpenter</h3>
+                <p>Furniture & woodwork solutions.</p>
+                <button onclick="bookService('Carpenter')">Book</button>
+            </div>
+
+            <div class="service-card">
+                <h3>Milkman</h3>
+                <p>Daily fresh milk delivery.</p>
+                <button onclick="bookService('Milkman')">Book</button>
+            </div>
+
+            <section class="orders">
+                <h2>My Orders</h2>
+                <div id="orderList"></div>
+            </section>
+
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Door2Door Services. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
